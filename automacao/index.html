@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://tiagobrugger.com.br/automacao/">
+<meta name="description" content="Automação de atendimento, planilhas e controles para pequenas empresas em Itanhaém, Mongaguá, Peruíbe, Praia Grande e São Vicente.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Automação para pequenas empresas", "description": "Automação de atendimento, planilhas e controles para pequenas empresas em Itanhaém, Mongaguá, Peruíbe, Praia Grande e São Vicente.", "provider": {"@type": "Person", "name": "Tiago Brugger", "url": "https://tiagobrugger.com.br"}, "areaServed": [{"@type": "City", "name": "Itanhaém"}, {"@type": "City", "name": "Mongaguá"}, {"@type": "City", "name": "Peruíbe"}, {"@type": "City", "name": "Praia Grande"}, {"@type": "City", "name": "São Vicente"}]}</script>
+<title>TIAGO | Automação para empresas do Litoral Sul</title>
+<link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--noite:#071F25;--tinta:#1A211E;--suave:#4A524E;--azul:#0F7C8F;--azul-claro:#7FD9E6;--nevoa:#F4F1EA;--linha:#EAE4D6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.65 Inter,system-ui,sans-serif;color:var(--tinta);background:#fff}
+h1,h2,h3,.marca{font-family:"Plus Jakarta Sans",Inter,sans-serif;letter-spacing:-.02em;line-height:1.18}
+h1{font-size:clamp(32px,4vw,50px);font-weight:600}
+h2{font-size:clamp(27px,3.2vw,40px);font-weight:600;max-width:21ch}
+h3{font-size:18px;font-weight:600;margin-bottom:8px}
+a{color:inherit}
+.caixa{max-width:1140px;margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+.nevoa{background:var(--nevoa)}
+.olho{font-size:13px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--azul);margin-bottom:14px}
+.texto{color:var(--suave);max-width:62ch;margin-top:18px}
+header{border-bottom:1px solid var(--linha)}
+header .caixa{display:flex;justify-content:space-between;align-items:center;min-height:76px;gap:16px}
+.marca{display:flex;gap:22px;text-decoration:none;color:var(--noite)}
+.marca span{display:flex;flex-direction:column;align-items:center}
+.marca b{font-size:28px;font-weight:700;line-height:1.1;letter-spacing:.04em}
+.marca small{font:500 11px Inter,sans-serif;color:var(--azul);margin-top:3px;white-space:nowrap;border-top:2px solid var(--azul-claro);padding-top:3px;align-self:stretch;text-align:center}
+@media(max-width:1040px){nav a:not(.botao){display:none}}
+@media(max-width:400px){.marca{gap:12px}.marca b{font-size:24px}.marca small{font-size:10px}}
+nav{display:flex;gap:28px;align-items:center;font-size:15px;font-weight:500}
+nav a{text-decoration:none}
+.botao{display:inline-block;background:var(--azul);color:#fff;font:600 15px Inter,sans-serif;padding:14px 24px;border:1px solid var(--azul);border-radius:9px;text-decoration:none;cursor:pointer}
+.herói .acoes .botao:first-child,.form .botao{font-weight:600}
+.herói .acoes .botao:first-child{background:var(--azul-claro);border-color:var(--azul-claro);color:var(--noite)}
+.botao.vazado{background:transparent;border-color:#3F7079}
+.herói{background:linear-gradient(160deg,var(--noite) 0%,#0B2F37 60%,#103F4A 100%);color:#fff;padding:88px 0}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.duas>*{min-width:0}
+.herói .olho{color:var(--azul-claro)}
+h1 span{color:var(--azul-claro)}
+.herói p.apoio{color:#D6E4E6;margin-top:22px;max-width:52ch}
+.acoes{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.tela{background:#fff;color:var(--tinta);border-radius:14px;overflow:hidden;font-size:14px;line-height:1.45}
+.tela-topo{display:flex;justify-content:space-between;gap:8px;padding:14px 18px;border-bottom:1px solid var(--linha);font-weight:600}
+.tela-corpo{display:grid;grid-template-columns:1fr 1fr;min-height:310px}
+.tela-corpo>div{padding:16px;min-width:0}
+.conversa{background:var(--nevoa);border-right:1px solid var(--linha)}
+.msg{background:#fff;border:1px solid var(--linha);border-radius:10px;padding:9px 12px;margin-bottom:10px}
+.msg.nossa{background:#E3F1F2;border-color:#C5E2E5;margin-left:20px}
+.item{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--linha)}
+.item b{min-width:44px}
+.item.novo{background:#E3F1F2;margin:0 -8px;padding-inline:8px;border-radius:8px;border-color:transparent}
+.item small{display:block;color:var(--suave)}
+.passo-demo{display:flex;gap:8px;flex-wrap:wrap;padding:12px 18px;border-top:1px solid var(--linha)}
+.passo-demo button{font:500 13px Inter,sans-serif;background:#fff;border:1px solid var(--linha);border-radius:999px;padding:7px 14px;cursor:pointer;color:var(--tinta)}
+.passo-demo button[aria-pressed=true]{background:var(--tinta);border-color:var(--tinta);color:#fff}
+.legenda{font-size:13px;color:#A9C3C7;margin-top:12px}
+.tres,.quatro{display:grid;gap:18px;margin-top:44px;grid-template-columns:repeat(3,1fr)}
+.quatro{grid-template-columns:repeat(4,1fr)}
+.cartao{background:#fff;border:1px solid var(--linha);border-radius:14px;padding:26px;font-size:15px;color:var(--suave)}
+.cartao h3{color:var(--tinta)}
+.cartao .num{font-weight:600;color:var(--azul);font-size:13px;margin-bottom:12px}
+.cartao .decide{margin-top:16px;padding-top:14px;border-top:1px solid var(--linha);font-weight:600;font-size:13px;color:var(--tinta)}
+ul{list-style:none}
+.regras li{padding:13px 0;border-bottom:1px solid var(--linha);color:var(--suave);font-size:15px}
+.retrato{width:100%;max-width:380px;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:14px}
+details{border-bottom:1px solid var(--linha);padding:18px 0}
+summary{cursor:pointer;font-weight:600}
+details p{color:var(--suave);margin-top:10px;max-width:70ch}
+.form{background:#fff;color:var(--tinta);border-radius:14px;padding:28px}
+.opcoes{display:grid;gap:8px;margin:18px 0}
+.opcoes label{display:flex;gap:12px;align-items:center;border:1px solid var(--linha);border-radius:9px;padding:12px 14px;cursor:pointer;font-size:15px;font-weight:500}
+.opcoes label:has(:checked){border-color:var(--azul);background:#E3F1F2}
+input[type=text]{width:100%;font:400 15px Inter,sans-serif;padding:12px 14px;border:1px solid var(--linha);border-radius:9px;margin-bottom:14px}
+.form .botao{width:100%;text-align:center}
+footer{padding:32px 0;font-size:14px;color:var(--suave)}
+@media(max-width:900px){.duas,.tres,.quatro{grid-template-columns:1fr}.duas{gap:40px}section,.herói{padding:60px 0}nav a:not(.botao){display:none}}
+@media(max-width:520px){.tela-corpo{grid-template-columns:1fr}.conversa{border-right:0;border-bottom:1px solid var(--linha)}nav .botao{display:none}}
+</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-979721670"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','AW-979721670');</script>
+</head>
+<body>
+<header><div class="caixa">
+  <a class="marca" href="#" aria-label="TIAGO: Tecnologia, Inteligência Artificial, Go"><span><b>T</b><small>Tecnologia</small></span><span><b>IA</b><small>Inteligência Artificial</small></span><span><b>GO</b><small>Seguir em frente</small></span></a>
+  <nav><a href="#entregas">O que entrego</a><a href="#metodo">Como funciona</a><a href="#combinados">Combinados</a><a class="botao" href="#contato">Falar sobre minha rotina</a></nav>
+</div></header>
+
+<div class="herói"><div class="caixa duas">
+  <div>
+    <p class="olho">Automação para pequenas empresas</p>
+    <h1>O pedido chega pelo WhatsApp e <span>já entra na sua agenda</span></h1>
+    <p class="apoio">Organizo atendimento, planilhas e controles de empresas do Litoral Sul. Você começa automatizando uma primeira etapa e, daqui a pouco, sua rotina inteira já está automatizada.</p>
+    <div class="acoes"><a class="botao" href="#contato">Agende uma conversa inicial sem custo</a><a class="botao vazado" href="#metodo">Ver como funciona</a></div>
+  </div>
+  <div>
+    <div class="tela">
+      <div class="tela-topo"><span>Atendimento e agenda</span><span id="status">Pedido recebido</span></div>
+      <div class="tela-corpo">
+        <div class="conversa" id="conversa"></div>
+        <div id="agenda"></div>
+      </div>
+      <div class="passo-demo">
+        <button type="button" data-p="0" aria-pressed="true">1. Pedido</button>
+        <button type="button" data-p="1" aria-pressed="false">2. Agendamento</button>
+        <button type="button" data-p="2" aria-pressed="false">3. Confirmação</button>
+      </div>
+    </div>
+    <p class="legenda">Exemplo de fluxo com dados fictícios. Toque nas etapas.</p>
+  </div>
+</div></div>
+
+<section id="entregas"><div class="caixa">
+  <p class="olho">O que entrego</p>
+  <h2>Comece pelo que mais toma o seu tempo</h2>
+  <p class="texto">Para quem ainda responde cliente, atualiza planilha e controla pedido no braço.</p>
+  <div class="tres">
+    <div class="cartao"><h3>Planilhas que trabalham por você</h3>Cálculos, conferências e atualizações automáticas, sem digitar duas vezes.</div>
+    <div class="cartao"><h3>Seu processo desenhado</h3>O caminho de cada tarefa organizado num fluxograma, para enxergar o que dá para simplificar.</div>
+    <div class="cartao"><h3>Planilha que vira painel</h3>Seus dados numa página simples, com tabelas e filtros fáceis de consultar.</div>
+  </div>
+  <p class="texto">Integrações entre setores, bancos de dados, respostas automáticas e sistema interno entram em módulos seguintes, com escopo próprio.</p>
+</div></section>
+
+<section class="nevoa" id="metodo"><div class="caixa">
+  <p class="olho">Como funciona</p>
+  <h2>Cada etapa fica combinada antes de começar</h2>
+  <div class="quatro">
+    <div class="cartao"><div class="num">01</div><h3>Conversa</h3>Você explica o que quer resolver e eu descrevo como seria a primeira etapa.<div class="decide">Sem custo e sem compromisso</div></div>
+    <div class="cartao"><div class="num">02</div><h3>Ata de escopo</h3>O que será entregue fica registrado por escrito.<div class="decide">Só começa com o seu acordo</div></div>
+    <div class="cartao"><div class="num">03</div><h3>Construção</h3>Construção por etapas, com a sua validação em cada uma.<div class="decide">Você confere e pede ajustes</div></div>
+    <div class="cartao"><div class="num">04</div><h3>Entrega</h3>A solução funcionando e a orientação para usar.<div class="decide">Novos ajustes viram outro módulo</div></div>
+  </div>
+</div></section>
+
+<section id="combinados"><div class="caixa">
+    <p class="olho">Antes de começar</p>
+    <h2>Combinados claros</h2>
+    <ul class="regras" style="margin-top:28px;max-width:820px">
+      <li>O computador ou dispositivo que roda a solução, a internet e a energia são do cliente.</li>
+      <li>O backup dos dados é responsabilidade do cliente; eu oriento como fazer.</li>
+      <li>A solução é entregue funcionando no ambiente combinado, sem garantia após mudanças feitas pelo cliente ou por terceiros.</li>
+      <li>Suporte depois da entrega não está incluído.</li>
+      <li>Se houver dados de clientes finais, o tratamento é combinado na ata.</li>
+    </ul>
+</div></section>
+
+<section class="nevoa"><div class="caixa duas">
+  <img class="retrato" src="../assets/img/tiago-foto-provisoria.webp" alt="Tiago Brugger">
+  <div>
+    <p class="olho">Quem faz</p>
+    <h2>Tiago Brugger, do Litoral Sul</h2>
+    <p class="texto">Uso IA e automação na minha própria operação, com coleta de dados de várias fontes, banco de dados, painel de consulta e IA integrada. É o mesmo tipo de solução que implemento na sua empresa.</p>
+    <p class="texto">Atendimento presencial ou online, conforme combinado, de segunda a quinta à noite.</p>
+  </div>
+</div></section>
+
+<section><div class="caixa">
+  <p class="olho">Perguntas frequentes</p>
+  <h2>Antes de chamar</h2>
+  <div style="margin-top:32px">
+    <details><summary>Preciso trocar o sistema que já uso?</summary><p>Na conversa inicial vemos o que você já tem e o que dá para aproveitar. O módulo parte das suas planilhas e rotinas.</p></details>
+    <details><summary>E se eu não souber o que automatizar?</summary><p>Basta contar como é um dia de trabalho. O fluxograma do processo mostra por onde começar.</p></details>
+    <details><summary>O que acontece depois da entrega?</summary><p>A solução fica com você. Novos ajustes são um novo módulo, combinado antes.</p></details>
+  </div>
+</div></section>
+
+<section class="herói" id="contato"><div class="caixa duas">
+  <div>
+    <p class="olho">Contato</p>
+    <h2>Qual parte da rotina você quer resolver?</h2>
+    <p class="apoio">Escolha uma opção. A mensagem abre pronta no seu WhatsApp e você decide se envia.</p>
+  </div>
+  <form class="form" id="form">
+    <div class="opcoes">
+      <label><input type="radio" name="assunto" value="atendimento e agendamento" checked>Atendimento e agendamento</label>
+      <label><input type="radio" name="assunto" value="planilhas e controles">Planilhas e controles</label>
+      <label><input type="radio" name="assunto" value="um painel com os meus dados">Um painel com os meus dados</label>
+      <label><input type="radio" name="assunto" value="algo que ainda estou avaliando">Ainda estou avaliando</label>
+    </div>
+    <input type="text" id="nome" placeholder="Seu nome" aria-label="Seu nome" autocomplete="given-name">
+    <button class="botao" type="submit">Abrir no WhatsApp</button>
+  </form>
+</div></section>
+
+<footer><div class="caixa">TIAGO: Tecnologia, Inteligência Artificial e Go, de seguir em frente. Litoral Sul.</div></footer>
+
+<script>
+const msg=(t,n)=>`<div class="msg${n?' nossa':''}">${t}</div>`;
+const item=(h,a,b,n)=>`<div class="item${n?' novo':''}"><b>${h}</b><span>${a}<small>${b}</small></span></div>`;
+const pedido=msg('Boa noite! Tem horário na quinta à tarde?');
+const oferta=msg('Temos às 15h ou às 16h30. Qual fica melhor?',1)+msg('15h, por favor.');
+const base=[item('14:00','Cliente Exemplo 1','Retorno'),item('16:30','Cliente Exemplo 2','Primeira visita')];
+const novo=s=>[base[0],item('15:00','Cliente Exemplo 3',s,1),base[1]];
+const passos=[
+ ['Pedido recebido',pedido,[base[0],item('15:00','Horário livre','Quinta-feira'),base[1]]],
+ ['Horário reservado',pedido+oferta,novo('Aguardando confirmação')],
+ ['Confirmado',oferta+msg('Confirmado para quinta às 15h. Envio um lembrete na véspera.',1),novo('Confirmado, lembrete programado')]];
+const $=id=>document.getElementById(id);
+function mostra(i){const[s,c,a]=passos[i];$('status').textContent=s;$('conversa').innerHTML=c;$('agenda').innerHTML=a.join('');
+ document.querySelectorAll('[data-p]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p==i))}
+document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>mostra(+b.dataset.p));
+mostra(0);
+function linkZap(){const nome=$('nome').value.trim(),a=document.querySelector('[name=assunto]:checked').value;
+ return 'https://wa.me/5511975348956?text='+encodeURIComponent(`Olá! ${nome?'Sou '+nome+'. ':''}Quero conversar sobre ${a}.`)}
+$('form').onsubmit=e=>{e.preventDefault();window.open(linkZap(),'_blank','noopener');
+ if(window.gtag)gtag('event','conversion',{send_to:'AW-979721670/08ApCJHQm6UdEMa7ldMD'})};
+</script>
+</body>
+</html>
